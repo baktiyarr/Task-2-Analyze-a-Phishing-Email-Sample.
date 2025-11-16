@@ -1,0 +1,19 @@
+=== Email Header Analysis ===
+
+SPF: Fail Reason: The sending IP address does not match the authorized
+IPs of the domain.
+
+DKIM: Fail Reason: No DKIM signature found or signature invalid.
+
+DMARC: Fail Reason: Domain does not publish DMARC policy.
+
+Return-Path: bounce@random-mail-server.net Mismatch with From address:
+support@bank-secure-verification.com
+
+Received From IP: 185.22.154.99 IP Location: Russia (not related to the
+claimed bank)
+
+X-Mailer: Unknown Suspicious custom mailer used.
+
+Conclusion: Header indicates spoofed sender domain, mismatched
+return-path, unauthorized server, and failed authentication.

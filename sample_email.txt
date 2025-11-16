@@ -1,0 +1,17 @@
+From: Security Alert support@bank-secure-verification.com To: User
+you@example.com Subject: Urgent: Your Account Will Be Suspended
+
+Dear Customer,
+
+Your online banking account has been flagged for unusual activity. To
+avoid suspension within 24 hours, you must verify your identity
+immediately.
+
+Please click the link below to confirm your account:
+https://bank-verification-security.com/login
+
+Failure to do so will result in permanent account suspension.
+
+Regards, Bank Security Team
+
+(Do not reply to this automated message)
